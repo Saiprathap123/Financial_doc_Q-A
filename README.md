@@ -42,6 +42,16 @@ This is a web application that processes financial documents (PDF and Excel) and
 2.  **Process the Document**: Click the "Process Document" button. The application will extract the text and tables and prepare them for the AI.
 3.  **Start Chatting**: Use the chat interface to ask questions about the document's content, such as "What was the total revenue?", "List the key expenses for the year?", or "What is the net profit?".
 
+   <img width="1916" height="958" alt="image" src="https://github.com/user-attachments/assets/b3947003-ed29-4d8a-8118-38a7c70c2099" />
+   <img width="1919" height="980" alt="Screenshot 2025-09-16 202706" src="https://github.com/user-attachments/assets/62491b35-8625-47f4-a085-e8d81e40abc6" />
+   <img width="1919" height="993" alt="Screenshot 2025-09-16 191120" src="https://github.com/user-attachments/assets/ac531c9b-4223-4024-9bbb-b60d7c48c3ca" />
+   <img width="1919" height="918" alt="Screenshot 2025-09-16 164332" src="https://github.com/user-attachments/assets/645e4959-adfc-48f2-8422-6cb224948a29" />
+
+
+   
+
+
+
 ## 💡 Extended Version: Handling Large Documents with FAISS
 
 For this assignment, the RAG pipeline processes all document content and provides it to the LLM. While this is effective for small- to medium-sized documents, it becomes inefficient for very large files like **10-K filings**, which can be hundreds of pages long. A 10-K filing is a comprehensive, annual report required by the U.S. Securities and Exchange Commission (SEC) that provides a detailed overview of a company's financial performance, including everything from business operations to risk factors and audited financial statements. 
