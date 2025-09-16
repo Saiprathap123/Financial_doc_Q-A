@@ -1,0 +1,14 @@
+streamlit
+pdfplumber
+pypdf
+pandas
+openpyxl
+requests
+transformers
+torch
+ollama
+faiss-cpu
+sentence-transformers
+langchain 
+langchain-community
+langchain-ollama
